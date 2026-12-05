@@ -98,6 +98,8 @@ Paste the real text. The skill cannot see your admin, and it will mark anything 
 
 This free skill checks one listing at a time. The **[Shopify Catalog & Product-Data Skill Set](https://aykutmayali.gumroad.com/l/shopify-catalog-product-data-skill-set)** ($12) runs on a Shopify product CSV export and checks a whole catalog for Catalog eligibility, variants, barcodes and Google & YouTube sync readiness. Read-only by default.
 
+The **[Product Photo & Attribute Skill Set](https://aykutmayali.gumroad.com/l/product-photo-attribute-skill-set)** ($9) audits product photos, alt text, image links and attributes (color, size, material, GTIN) across Shopify, WooCommerce, Etsy and product feeds.
+
 A printable companion is also free: the **[AI Shopping Quick Check](https://aykutmayali.gumroad.com/l/ai-shopping-quick-check)** (2-page checklist for Etsy and Shopify).
 
 All products and services: [https://aykutmayali.github.io](https://aykutmayali.github.io)
